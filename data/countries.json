@@ -1,0 +1,991 @@
+[
+ {
+  "country": "Antigua and Barbuda",
+  "iso": "ag",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 230,
+  "hz": "60"
+ },
+ {
+  "country": "Anguilla",
+  "iso": "ai",
+  "plugs": [
+   "A"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Angola",
+  "iso": "ao",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Argentina",
+  "iso": "ar",
+  "plugs": [
+   "C",
+   "I"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Austria",
+  "iso": "at",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Australia",
+  "iso": "au",
+  "plugs": [
+   "I"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "iso": "ba",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Barbados",
+  "iso": "bb",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 115,
+  "hz": "50"
+ },
+ {
+  "country": "Bulgaria",
+  "iso": "bg",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Bahrain",
+  "iso": "bh",
+  "plugs": [
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Bermuda",
+  "iso": "bm",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Brunei",
+  "iso": "bn",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Bahamas",
+  "iso": "bs",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Canada",
+  "iso": "ca",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Switzerland",
+  "iso": "ch",
+  "plugs": [
+   "C",
+   "J"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "China",
+  "iso": "cn",
+  "plugs": [
+   "A",
+   "C",
+   "I"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Colombia",
+  "iso": "co",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Costa Rica",
+  "iso": "cr",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Cape Verde",
+  "iso": "cv",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Cyprus",
+  "iso": "cy",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Germany",
+  "iso": "de",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Dominican Republic",
+  "iso": "do",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Ecuador",
+  "iso": "ec",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Estonia",
+  "iso": "ee",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Egypt",
+  "iso": "eg",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Spain",
+  "iso": "es",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Finland",
+  "iso": "fi",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Fiji",
+  "iso": "fj",
+  "plugs": [
+   "I"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Falkland Islands",
+  "iso": "fk",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Micronesia",
+  "iso": "fm",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Gabon",
+  "iso": "ga",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "United Kingdom",
+  "iso": "gb",
+  "plugs": [
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Grenada",
+  "iso": "gd",
+  "plugs": [
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Gambia",
+  "iso": "gm",
+  "plugs": [
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Greece",
+  "iso": "gr",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Guatemala",
+  "iso": "gt",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Guam",
+  "iso": "gu",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Guinea-Bissau",
+  "iso": "gw",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Honduras",
+  "iso": "hn",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Croatia",
+  "iso": "hr",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Haiti",
+  "iso": "ht",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Hungary",
+  "iso": "hu",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Ireland",
+  "iso": "ie",
+  "plugs": [
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Iran",
+  "iso": "ir",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Iceland",
+  "iso": "is",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Japan",
+  "iso": "jp",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 100,
+  "hz": "50"
+ },
+ {
+  "country": "Kenya",
+  "iso": "ke",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Kyrgyzstan",
+  "iso": "kg",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Cambodia",
+  "iso": "kh",
+  "plugs": [
+   "A",
+   "C",
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "South Korea",
+  "iso": "kr",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "60"
+ },
+ {
+  "country": "Kuwait",
+  "iso": "kw",
+  "plugs": [
+   "C",
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Cayman Islands",
+  "iso": "ky",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Kazakhstan",
+  "iso": "kz",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "St. Lucia",
+  "iso": "lc",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Liechtenstein",
+  "iso": "li",
+  "plugs": [
+   "C",
+   "J"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Luxembourg",
+  "iso": "lu",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Latvia",
+  "iso": "lv",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Moldova",
+  "iso": "md",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Montenegro",
+  "iso": "me",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Macedonia",
+  "iso": "mk",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Mauritania",
+  "iso": "mr",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Mauritius",
+  "iso": "mu",
+  "plugs": [
+   "C",
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Malawi",
+  "iso": "mw",
+  "plugs": [
+   "G"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Mexico",
+  "iso": "mx",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 127,
+  "hz": "60"
+ },
+ {
+  "country": "Nicaragua",
+  "iso": "ni",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Netherlands",
+  "iso": "nl",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Norway",
+  "iso": "no",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Nauru",
+  "iso": "nr",
+  "plugs": [
+   "I"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "New Zealand",
+  "iso": "nz",
+  "plugs": [
+   "I"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Oman",
+  "iso": "om",
+  "plugs": [
+   "C",
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Peru",
+  "iso": "pe",
+  "plugs": [
+   "A",
+   "B",
+   "C"
+  ],
+  "volts": 220,
+  "hz": "60"
+ },
+ {
+  "country": "Papua New Guinea",
+  "iso": "pg",
+  "plugs": [
+   "I"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Portugal",
+  "iso": "pt",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Palau",
+  "iso": "pw",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Paraguay",
+  "iso": "py",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Romania",
+  "iso": "ro",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Serbia",
+  "iso": "rs",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Solomon Islands",
+  "iso": "sb",
+  "plugs": [
+   "G",
+   "I"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Seychelles",
+  "iso": "sc",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Sweden",
+  "iso": "se",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Slovenia",
+  "iso": "si",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Somalia",
+  "iso": "so",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Suriname",
+  "iso": "sr",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 127,
+  "hz": "60"
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "iso": "st",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "El Salvador",
+  "iso": "sv",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 115,
+  "hz": "60"
+ },
+ {
+  "country": "Togo",
+  "iso": "tg",
+  "plugs": [
+   "C"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Thailand",
+  "iso": "th",
+  "plugs": [
+   "A",
+   "B",
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Tajikistan",
+  "iso": "tj",
+  "plugs": [
+   "C",
+   "F",
+   "I"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Turkmenistan",
+  "iso": "tm",
+  "plugs": [
+   "B",
+   "C",
+   "F"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Tonga",
+  "iso": "to",
+  "plugs": [
+   "I"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "Turkey",
+  "iso": "tr",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Trinidad & Tobago",
+  "iso": "tt",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 115,
+  "hz": "60"
+ },
+ {
+  "country": "Tuvalu",
+  "iso": "tv",
+  "plugs": [
+   "I"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Taiwan",
+  "iso": "tw",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Ukraine",
+  "iso": "ua",
+  "plugs": [
+   "C",
+   "F"
+  ],
+  "volts": 230,
+  "hz": "50"
+ },
+ {
+  "country": "Uganda",
+  "iso": "ug",
+  "plugs": [
+   "G"
+  ],
+  "volts": 240,
+  "hz": "50"
+ },
+ {
+  "country": "United States",
+  "iso": "us",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "Venezuela",
+  "iso": "ve",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 120,
+  "hz": "60"
+ },
+ {
+  "country": "British Virgin Islands",
+  "iso": "vg",
+  "plugs": [
+   "A",
+   "B"
+  ],
+  "volts": 110,
+  "hz": "60"
+ },
+ {
+  "country": "Vanuatu",
+  "iso": "vu",
+  "plugs": [
+   "C",
+   "G",
+   "I"
+  ],
+  "volts": 220,
+  "hz": "50"
+ },
+ {
+  "country": "Samoa",
+  "iso": "ws",
+  "plugs": [
+   "I"
+  ],
+  "volts": 230,
+  "hz": "50"
+ }
+]

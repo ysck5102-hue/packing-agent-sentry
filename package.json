@@ -1,0 +1,1 @@
+{"name":"packing-agent","private":true,"type":"module","dependencies":{"@sentry/node":"^11.29.0"}}
